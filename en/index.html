@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pack &amp; Fly</title>
+<meta name="description" content="Pack &amp; Fly, a suitcase puzzle game for iPhone and iPad. Privacy policy and support.">
+<link rel="icon" href="../img/icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Grandstander:wght@600;700&display=swap">
+<style>
+:root{color-scheme:light;--night:#021a22;--petrol:#07404e;--teal:#158189;--well:#0a5562;--sun:#fad944;--mist:#d6eeee}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--petrol);color:#fff;font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Grandstander,Figtree,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,7vw,68px)}h2{font-size:clamp(30px,4.5vw,44px)}h3{font-size:22px}
+p{margin:.7em 0 0;max-width:62ch}a{color:inherit}img{display:block;max-width:100%;height:auto}
+.in{max-width:1160px;margin:auto;padding-inline:20px}
+nav{position:sticky;top:0;z-index:5;background:var(--petrol);border-bottom:5px solid #1c97a0}
+nav .in{display:flex;align-items:center;gap:6px 22px;min-height:60px}
+nav b{display:flex;align-items:center;gap:10px;font:700 20px Grandstander,sans-serif;margin-right:auto}
+nav img{width:36px;border-radius:9px}
+nav a{padding:12px 0;text-decoration:none;font-weight:600}nav a:hover,nav a:focus-visible{text-decoration:underline;text-underline-offset:6px}
+.hero{position:relative;background:linear-gradient(#e6f5fae0,#e6f5fa00 62%),#cfeaf2 url(../img/terminal.jpg) center 28%/cover;overflow:hidden;color:var(--petrol)}
+.hero .in{padding-top:clamp(36px,6vw,72px);text-align:center}
+.hero p{margin-inline:auto;font-size:20px;font-weight:600;max-width:34ch}
+.soon{display:inline-block;margin-top:20px;padding:12px 26px;border-radius:20px;background:var(--sun);box-shadow:0 6px 0 #8a6a22;color:#33240a;font-weight:800}
+.row{display:flex;justify-content:center;align-items:flex-end;gap:clamp(10px,4vw,56px);margin-top:40px}
+.row img{width:clamp(92px,23vw,250px)}.row img:nth-child(2){width:clamp(104px,25vw,270px)}
+.belt{height:46px;background:repeating-linear-gradient(90deg,#46555c 0 22px,#2c383e 22px 26px);border-bottom:22px solid #0c6b77;margin-top:-8px}
+section{padding-block:clamp(48px,8vw,88px)}
+.how{background:var(--teal)}
+.how ul{list-style:none;margin:32px 0 0;padding:0;display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.how li img{height:110px;margin-bottom:14px}
+.shots{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:30px;padding-bottom:16px}
+.shots img{flex:none;width:min(68vw,270px);border-radius:26px;scroll-snap-align:start;border:4px solid #2f9aa1}
+.sets{background:var(--well)}.sets .in{display:grid;gap:36px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));align-items:center}
+.sets .row{margin:0;gap:12px}.sets .row img{width:30%}
+.text{background:#fff;color:#0c2f39}.text+.text{background:#e4f3f3}
+.text h3{margin-top:30px}.text .in{max-width:800px}.text a{color:#0b6b74;font-weight:600}
+dl{margin:26px 0 0}dt{font:600 20px Grandstander,sans-serif;margin-top:22px}dd{margin:4px 0 0;max-width:64ch}
+footer{background:var(--night);color:var(--mist);padding-block:30px;font-size:15px}footer .in{display:flex;flex-wrap:wrap;gap:8px 24px}
+@media(max-width:560px){nav .in{gap:0 14px;font-size:15px}nav b span{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<nav><div class="in"><b><img src="../img/icon.png" alt=""><span>Pack &amp; Fly</span></b><a href="#game">Game</a><a href="#privacy">Privacy</a><a href="#support">Support</a><a href="../" lang="tr">Türkçe</a></div></nav>
+<header class="hero"><div class="in"><h1>Pack &amp; Fly</h1><p>Fit everything in the suitcase, shut the lid, fly to the next city.</p><span class="soon">Coming soon to the App Store</span>
+<div class="row"><img src="../img/leather.webp" alt="Brown leather suitcase"><img src="../img/turquoise.webp" alt="Turquoise wheeled suitcase"><img src="../img/silver.webp" alt="Silver metal suitcase"></div></div><div class="belt"></div></header>
+<section class="how" id="game"><div class="in"><h2>160 suitcases, 8 cities</h2><p>Every suitcase has a different shape inside. Turn the items, fit them in, leave no gap. Later on the scale joins in: the suitcase must be full and still stay under the weight limit.</p>
+<ul><li><img src="../img/tag.webp" alt=""><h3>Help when you’re stuck</h3><p>A gold tag puts one item in the right place.</p></li>
+<li><img src="../img/scale.webp" alt=""><h3>Extras stay at home</h3><p>The scale removes the items that don’t belong.</p></li>
+<li><img src="../img/bag.webp" alt=""><h3>No ads</h3><p>The game shows no ads. All 160 levels can be finished without paying.</p></li></ul></div></section>
+<section><div class="in"><h2>From the game</h2><div class="shots" tabindex="0" role="region" aria-label="Screenshots">
+<img src="../img/e1.jpg" width="540" height="1173" loading="lazy" alt="Packing screen with an empty suitcase">
+<img src="../img/e2.jpg" width="540" height="1173" loading="lazy" alt="Dragging an item into a suitcase">
+<img src="../img/e3.jpg" width="540" height="1173" loading="lazy" alt="Menu with the daily reward">
+<img src="../img/e5.jpg" width="540" height="1173" loading="lazy" alt="Passport with city stamps">
+<img src="../img/e6.jpg" width="540" height="1173" loading="lazy" alt="Duty Free shop">
+</div></div></section>
+<section class="sets"><div class="in"><div><h2>Pick your suitcase</h2><p>The Night Express and Grand Hotel collections change the look of every suitcase on the home screen. Both are optional in-app purchases and give no advantage in the game.</p></div>
+<div class="row"><img src="../img/gece_leather.webp" alt="Navy quilted suitcase"><img src="../img/gece_turquoise.webp" alt="Burgundy velvet suitcase"><img src="../img/otel_turquoise.webp" alt="Pink suitcase"></div></div></section>
+<section class="text" id="privacy"><div class="in"><h2>Privacy policy</h2><p>Last updated: December 23, 2026</p>
+<p><strong>Pack &amp; Fly needs no account, does not track you and collects no data about you.</strong> This policy covers the iPhone and iPad version of Pack &amp; Fly, called Kapat Uçalım in Turkish.</p>
+<h3>What stays on your phone</h3><p>The name you type, your avatar, level progress, coins, settings and a count of your steps in the shop are stored only on your device. They are not sent to us. If you delete the game, they are deleted from your device too. If device backup is on, Apple may include them in your backup.</p>
+<h3>Purchases</h3><p>Apple takes the payment. Your card details, name and email address never reach the game. To deliver and restore what you bought, the game reads the transaction record Apple gives to your device. See the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</p>
+<h3>Notifications</h3><p>Reminders are off at first. If you turn them on, your phone plans them itself; no server is used. You can turn them off in Settings at any time.</p>
+<h3>Ads and analytics</h3><p>The game has no ads, no analytics tools and no third-party tracking code.</p>
+<h3>Children</h3><p>The game collects no personal information from anyone, including children.</p>
+<h3>If you write to us</h3><p>If you email support, we use your address and message only to answer you. We delete them when you ask.</p>
+<h3>Changes</h3><p>If this policy changes, we publish the new text and its date on this page.</p></div></section>
+<section class="text" id="support"><div class="in"><h2>Support</h2><p>Something wrong? Write to <a href="mailto:yakupatc7312@gmail.com?subject=Pack%20%26%20Fly%20support">yakupatc7312@gmail.com</a>. Add your phone model and level number and we can solve it faster.</p>
+<dl><dt>I changed phones. Where are my purchases?</dt><dd>Use the same Apple account, open Menu, Settings and tap “Restore purchases”. The Lounge Card and collections come back. Coins and helper bags are used up, so they can’t be restored.</dd>
+<dt>I paid but got nothing.</dt><dd>Close and reopen the game while online; a waiting payment is delivered at launch. If a family member must approve, the item is added after approval.</dd>
+<dt>I want a refund.</dt><dd>Apple handles refunds: <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</dd>
+<dt>Does my progress move to another phone?</dt><dd>Progress is kept on your device. If you set up the new phone from the old phone’s backup, it may come along.</dd>
+<dt>What is energy?</dt><dd>You have 5. Losing a level uses 1, and 1 returns every 30 minutes. The first 10 levels use none.</dd></dl></div></section>
+<footer><div class="in"><span>Pack &amp; Fly, 2026</span><a href="#privacy">Privacy policy</a><a href="#support">Support</a><a href="../" lang="tr">Türkçe</a></div></footer>
+</body></html>
